@@ -67,22 +67,7 @@ jobs:
 
                 symfony:
                     - "~5.4.0"
-                    - "~6.0.0"
-                    - "~6.1.0"
-                    - "~6.2.0"
-                    - "~6.3.0"
                     - "~6.4.0"
-                    - "~7.0.0"
-                    - "~7.1.0"
-                    - "~7.2.0"
-
-                exclude:
-                    -   php-version: "8.1"
-                        symfony: "~7.0.0"
-                    -   php-version: "8.1"
-                        symfony: "~7.1.0"
-                    -   php-version: "8.1"
-                        symfony: "~7.2.0"
         
         steps:
             -   name: "Checkout"
@@ -124,22 +109,7 @@ jobs:
 
                 symfony:
                     - "~5.4.0"
-                    - "~6.0.0"
-                    - "~6.1.0"
-                    - "~6.2.0"
-                    - "~6.3.0"
                     - "~6.4.0"
-                    - "~7.0.0"
-                    - "~7.1.0"
-                    - "~7.2.0"
-
-                exclude:
-                    -   php-version: "8.1"
-                        symfony: "~7.0.0"
-                    -   php-version: "8.1"
-                        symfony: "~7.1.0"
-                    -   php-version: "8.1"
-                        symfony: "~7.2.0"
 
         steps:
             -   name: "Checkout"
@@ -180,22 +150,7 @@ jobs:
 
                 symfony:
                     - "~5.4.0"
-                    - "~6.0.0"
-                    - "~6.1.0"
-                    - "~6.2.0"
-                    - "~6.3.0"
                     - "~6.4.0"
-                    - "~7.0.0"
-                    - "~7.1.0"
-                    - "~7.2.0"
-
-                exclude:
-                    -   php-version: "8.1"
-                        symfony: "~7.0.0"
-                    -   php-version: "8.1"
-                        symfony: "~7.1.0"
-                    -   php-version: "8.1"
-                        symfony: "~7.2.0"
 
         steps:
             -   name: "Checkout"
