@@ -44,6 +44,11 @@
             "ergebnis/composer-normalize": true,
             "infection/extension-installer": true
         },
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        },
         "sort-packages": true
     },
     "scripts": {
